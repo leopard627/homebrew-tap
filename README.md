@@ -6,6 +6,21 @@
 
 찾다는 한글 초성과 한영 오타를 지원하는 Mac 파일 검색 앱입니다. macOS 14 이상의 Apple Silicon 및 Intel Mac에서 사용할 수 있습니다.
 
+0.2.0은 Apple 공증 전 버전입니다. 실행이 차단되는 경우 Xcode와 아래 명령으로 직접 빌드할 수 있습니다.
+
+**Version 0.2.0 is not Apple-notarized.** macOS may block the prebuilt app. To build locally with Homebrew and Xcode, use the following commands. Homebrew installs Rust as a build dependency.
+
+```sh
+brew tap leopard627/tap
+brew trust --formula leopard627/tap/chajda-source
+brew install --formula leopard627/tap/chajda-source
+chajda
+```
+
+If you already use rustup, you can replace the install line with `HOMEBREW_CHAJDA_RUST_BIN="$(dirname "$(rustup which cargo)")" brew install --formula --with-local-rust leopard627/tap/chajda-source`. Use `brew uninstall leopard627/tap/chajda-source` to remove this build.
+
+### Prebuilt app
+
 ```sh
 brew tap leopard627/tap
 brew trust --cask leopard627/tap/chajda
