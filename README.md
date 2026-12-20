@@ -1,4 +1,26 @@
-# AlPress for Homebrew
+# Homebrew tap · leopard627
+
+## Chajda · 찾다
+
+[Chajda](https://github.com/leopard627/Chajda) searches local filenames on macOS 14+ with Korean initials, typo correction and Quick Look. The universal app supports Apple Silicon and Intel.
+
+찾다는 한글 초성과 한영 오타를 지원하는 Mac 파일 검색 앱입니다. macOS 14 이상의 Apple Silicon 및 Intel Mac에서 사용할 수 있습니다.
+
+```sh
+brew tap leopard627/tap
+brew trust --cask leopard627/tap/chajda
+brew install --cask leopard627/tap/chajda
+open -a Chajda
+```
+
+```sh
+brew upgrade --cask leopard627/tap/chajda
+brew uninstall --cask leopard627/tap/chajda
+```
+
+[한국어 설명](https://github.com/leopard627/Chajda/blob/main/README.ko.md) · [English guide](https://github.com/leopard627/Chajda#readme)
+
+## AlPress for Homebrew
 
 [AlPress](https://github.com/leopard627/AlPress-CLI) shortens terminal output for coding agents. It works locally, without a model or an API key.
 
