@@ -1,6 +1,6 @@
 cask "chajda" do
-  version "0.2.1"
-  sha256 "95b9a357f8df156e262b2c716dfd7b93ed3a58a608b4f58ed48ce9cadb405fee"
+  version "0.3.0"
+  sha256 "014d9dc9a4392cea7d8c19227aa4b5bc57813c9cbed07bdafac3e6eda4dd7325"
 
   url "https://github.com/leopard627/Chajda/releases/download/v#{version}/Chajda-#{version}-macOS-universal.zip"
   name "Chajda"

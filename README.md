@@ -2,9 +2,9 @@
 
 ## Chajda · 찾다
 
-[Chajda](https://github.com/leopard627/Chajda) searches local filenames on macOS 14+ with Korean initials, typo correction and Quick Look. The universal app supports Apple Silicon and Intel.
+[Chajda](https://github.com/leopard627/Chajda) searches local filenames on macOS 14+ with Korean initials, typo correction and Quick Look. The universal app supports Apple Silicon, Intel and 30 interface languages. Developed by [Alpsoft Inc.](https://alpsoft.io).
 
-찾다는 한글 초성과 한영 오타를 지원하는 Mac 파일 검색 앱입니다. macOS 14 이상의 Apple Silicon 및 Intel Mac에서 사용할 수 있습니다.
+찾다는 [Alpsoft Inc.](https://alpsoft.io)가 개발한 Mac 파일 검색 앱입니다. 한글 초성 검색과 30개 언어의 화면을 지원합니다. macOS 14 이상의 Apple Silicon 및 Intel Mac에서 사용할 수 있습니다.
 
 GitHub 릴리스와 Homebrew Cask는 동일한 Apple 공증 앱을 제공합니다.
 
