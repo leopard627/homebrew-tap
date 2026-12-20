@@ -27,8 +27,8 @@ brew upgrade leopard627/tap/alpress
 brew uninstall leopard627/tap/alpress
 ```
 
-Homebrew builds from the verified source archive when a bottle is unavailable. Rust is a build dependency only. Compressed output can leave local plaintext originals for replay. Read the [storage guide](https://github.com/leopard627/AlPress-CLI/blob/main/SECURITY.md) before processing sensitive output.
+Apple Silicon and Linux x86_64 use Homebrew bottles where available. Other source builds require Rust only at build time. Intel macOS uses the checksum-verified universal macOS archive. That build is ad hoc signed and has no Apple notarization. Compressed output can leave local plaintext originals for replay. Read the [storage guide](https://github.com/leopard627/AlPress-CLI/blob/main/SECURITY.md) before processing sensitive output.
 
-설치 환경에 맞는 사전 빌드 패키지가 없으면 Homebrew가 소스를 검증한 뒤 빌드합니다. Rust는 빌드할 때만 필요합니다. 압축한 로그의 원문은 로컬에 평문으로 임시 저장될 수 있습니다.
+Apple Silicon과 Linux x86_64에서는 지원 환경에 맞는 사전 빌드 패키지를 사용합니다. 소스 빌드 시에만 Rust가 필요합니다. Intel Mac은 체크섬을 확인한 macOS 공용 ZIP을 사용합니다. 이 ZIP의 실행 파일은 임시 서명됐으며 Apple 공증을 받지 않았습니다. 압축한 로그의 원문은 로컬에 평문으로 임시 저장될 수 있습니다.
 
 [한국어 사용법](https://alprouter.com/docs/alpress#cli) · [English guide](https://alprouter.com/en/docs/alpress#cli) · [Benchmarks](https://github.com/leopard627/AlPress-benchmarks)
