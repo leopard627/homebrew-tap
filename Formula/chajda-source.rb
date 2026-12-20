@@ -1,8 +1,8 @@
 class ChajdaSource < Formula
   desc "Build Chajda filename search locally from Rust and Swift sources"
   homepage "https://github.com/leopard627/Chajda"
-  url "https://github.com/leopard627/Chajda/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "88faea5f34c121d000be254ca5dd95e652f605e4261e01df2c44574fc7c4c7b1"
+  url "https://github.com/leopard627/Chajda/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "b5e90284ee01d40cef92c3910dcaca51d2cd21d30b7a0dc04a7aff7d8150798e"
   license "MIT"
 
   option "with-local-rust", "Use the Rust toolchain in HOMEBREW_CHAJDA_RUST_BIN"
